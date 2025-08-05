@@ -1,0 +1,23 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# OS & IDE folders
+*.log
+*.env
+.env.*
+.idea/
+.vscode/
+
+# Cache & temporary files
+*.cache
+*.bak
+*.swp
+*.tmp
+*.zip
+
+# Ignore compiled or build folders
+1003040/
+html/
+scss/
+
